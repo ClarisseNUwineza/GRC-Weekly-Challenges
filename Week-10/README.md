@@ -168,14 +168,14 @@ Evidence that would support his explanation:
 Evidence that would undermine his explanation
 
 1.	Repeated access: Six record accesses over three weeks, rather than a single access to complete an administrative task.
-2.	
-3.	Absence of a ticket: No documented business justification or approved support request.
-4.	
-5.	Unnecessary information: Access to appointment history when only an address update was supposedly required.
-6.	
-7.	Personal relationship: The patient's former-partner relationship creates a potential personal-interest conflict requiring further investigation.
-8.	
-9.	Unusual access patterns: Access outside working hours, searches for other personal information, downloads or activity inconsistent with normal support responsibilities.
+	
+2.	Absence of a ticket: No documented business justification or approved support request.
+	
+3.	Unnecessary information: Access to appointment history when only an address update was supposedly required.
+	
+4.	Personal relationship: The patient's former-partner relationship creates a potential personal-interest conflict requiring further investigation.
+	
+5.	Unusual access patterns: Access outside working hours, searches for other personal information, downloads or activity inconsistent with normal support responsibilities.
 
 My  recommendation:  Immediately preserve audit logs, emails, support records and relevant system evidence. Suspend the engineer's access pending investigation, following appropriate HR and Legal procedures.
 Conduct an independent investigation and document the findings. Do not allow the employee to alter or delete relevant evidence.
