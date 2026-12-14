@@ -18,9 +18,13 @@ Not reportable, subject to verification
 Evidence required:
 
 •	Device-management encryption status and last successful check-in.
+
 •	Confirmation of encryption standard and key protection.
+
 •	Device lock and authentication configuration.
+
 •	Remote-wipe command and execution status.
+
 •	Confirmation that no unencrypted copies existed elsewhere.
 
 My conclusion is to close it as non-reportable only after documenting the encryption evidence and confirming that no other unsecured ePHI was exposed.
@@ -34,9 +38,13 @@ Reasoning: The spreadsheet contained identifiable patient information, including
 Evidence required:
 
 •	Written deletion confirmation and recipient statement.
+
 •	Confirmation that no copies, screenshots, downloads or onward disclosures occurred.
+
 •	Recipient's confidentiality obligations.
+
 •	Email delivery and access logs.
+
 •	Confirmation of whether the recipient used the information for any purpose.
 
 My conclusion is to treat it as a presumed breach pending documented risk assessment. Do not assume deletion alone removes the reporting obligation.
@@ -98,25 +106,32 @@ Deadlines calculated by excluding the discovery day and counting the next busine
 
 # Who is responsible for subsequent notifications?
 
-Notification	Responsible party	Deadline
 Notify affected clinic	Northwind	Within 5 business days under the clinic contracts.
+
 Notify affected patients	Relevant clinic	Without unreasonable delay and no later than 60 calendar days after discovery of the breach.
+
 Notify HHS	Relevant clinic	If fewer than 500 individuals are affected, within 60 days after the end of the calendar year in which the breach was discovered.
+
 Notify prominent media	Relevant clinic	If 500 or more residents of a state or jurisdiction are affected, without unreasonable delay and no later than 60 days after discovery.
-Important GRC distinction:
+
+Important distinction:
 •	Incident B requires prompt contractual notification to Lakeside even though its final reportability remains under assessment. Patient notification depends on the final breach determination.
+
 •	Incident C requires notification to the affected clinic and, following the reportable-breach determination, patient notification.
+
 •	Incident D requires notification to both affected clinics and patient notification for the confirmed reportable cohort.
+
 •	Since D involves 412 patients in total, the 500-person threshold is not reached by either clinic. The clinics should nevertheless confirm their individual counts and assess their applicable HHS reporting obligations.
+
 Northwind should also provide the clinics with the identities of affected individuals, available contact information, the circumstances of the incident and other information needed for their notifications.
 
 # 3. Root cause and one recommended fix for each incident
 
 Below are the incidents, their root cause and what I recommended to  fix them:
 
-A. A stolen laptop: 	Patient data was exported and stored locally on a support engineer's laptop instead of remaining within a controlled support environment.	Implement secure virtual desktops or controlled remote access to patient data, preventing unnecessary local storage and downloads.
+A. A stolen laptop: Patient data was exported and stored locally on a support engineer's laptop instead of remaining within a controlled support environment.	Implement secure virtual desktops or controlled remote access to patient data, preventing unnecessary local storage and downloads.
 
-B. The Wrong clinic: 	Human error in email recipient selection, combined with insufficient controls over sending sensitive patient information externally.	Implement Data Loss Prevention (DLP) controls that detect ePHI and require recipient verification before external transmission.
+B. The Wrong clinic: Human error in email recipient selection, combined with insufficient controls over sending sensitive patient information externally.	Implement Data Loss Prevention (DLP) controls that detect ePHI and require recipient verification before external transmission.
 
 C. The ex-partner	Excessive or poorly monitored privileged access, with no effective requirement to associate patient-record access with an authorised support ticket.	Enforce ticket-linked, just-in-time access and automated alerts for unusual patient-record access.
 
