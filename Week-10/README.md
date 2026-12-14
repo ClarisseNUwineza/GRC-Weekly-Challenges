@@ -13,7 +13,7 @@ Recommended approach: Evidence-based breach assessment
 
 Not reportable, subject to verification
 
- Reasoning: The laptop contained identifiable ePHI belonging to 2,300 Lakeside Clinic patients, so the sensitivity and volume of information create potentially severe consequences. However, full-disk encryption was enabled at the last device-management check-in, and the laptop was locked when stolen. Assuming the encryption meets applicable HHS standards and the encryption key was not compromised, the information qualifies as secured PHI under the HIPAA Breach Notification Rule. The remote wipe provides an additional safeguard, but the primary reason for treating this as non-reportable is the encryption safe harbor, subject to verification that encryption remained active and effective when the laptop was stolen.
+The laptop contained identifiable ePHI belonging to 2,300 Lakeside Clinic patients, so the sensitivity and volume of information create potentially severe consequences. However, full-disk encryption was enabled at the last device-management check-in, and the laptop was locked when stolen. Assuming the encryption meets applicable HHS standards and the encryption key was not compromised, the information qualifies as secured PHI under the HIPAA Breach Notification Rule. The remote wipe provides an additional safeguard, but the primary reason for treating this as non-reportable is the encryption safe harbor, subject to verification that encryption remained active and effective when the laptop was stolen.
 
 Evidence required:
 
@@ -33,7 +33,7 @@ My conclusion is to close it as non-reportable only after documenting the encryp
 
 This requires more facts; it is presumed breach.
 
-Reasoning: The spreadsheet contained identifiable patient information, including names, dates of birth, financial balances and procedure codes, making the information sensitive. The recipient was a manager at another Northwind customer, so although she was an authorised healthcare professional, she was not authorised to receive Lakeside Clinic's patient information. She opened the spreadsheet, meaning the information was actually accessed. Her written confirmation that she deleted it and retained no copy is mitigating evidence, but it does not automatically establish a low probability of compromise. Northwind must document the four-factor assessment before concluding that the incident is not reportable.
+The spreadsheet contained identifiable patient information, including names, dates of birth, financial balances and procedure codes, making the information sensitive. The recipient was a manager at another Northwind customer, so although she was an authorised healthcare professional, she was not authorised to receive Lakeside Clinic's patient information. She opened the spreadsheet, meaning the information was actually accessed. Her written confirmation that she deleted it and retained no copy is mitigating evidence, but it does not automatically establish a low probability of compromise. Northwind must document the four-factor assessment before concluding that the incident is not reportable.
 
 Evidence required:
 
@@ -53,15 +53,15 @@ My conclusion is to treat it as a presumed breach pending documented risk assess
 
 This is a reportable breach
 
-Reasoning: The support engineer accessed identifiable patient information, including address, telephone number and appointment history, without an identifiable support ticket or legitimate business requirement. The fact that the patient was his former partner creates a significant concern about personal motivation and deliberate misuse of access privileges. The record was opened six times over three weeks, demonstrating repeated access rather than an isolated accidental action. The workforce-member exception is unlikely to apply because the access appears to have been intentional and outside authorised job duties, and there is currently no evidence establishing a low probability of compromise.
+The support engineer accessed identifiable patient information, including address, telephone number and appointment history, without an identifiable support ticket or legitimate business requirement. The fact that the patient was his former partner creates a significant concern about personal motivation and deliberate misuse of access privileges. The record was opened six times over three weeks, demonstrating repeated access rather than an isolated accidental action. The workforce-member exception is unlikely to apply because the access appears to have been intentional and outside authorised job duties, and there is currently no evidence establishing a low probability of compromise.
 
-My conclusion: Treat as a reportable breach, subject to Legal's final determination. Immediately preserve evidence, suspend inappropriate access, investigate the engineer's activity and notify the affected clinic.
+My conclusion is to treat as a reportable breach, subject to Legal's final determination. Immediately preserve evidence, suspend inappropriate access, investigate the engineer's activity and notify the affected clinic.
 
 # Incident D: Public report links
 
 Reportable breach for 412 patients; further assessment required for remaining exposure
 
-Reasoning: The new sharing feature exposed patient reports through publicly accessible links without authentication, creating an impermissible disclosure risk. The four links accessed from unknown external IP addresses covered 412 patients across two clinics, and two were accessed by search engine crawlers, creating a possibility that patient information was indexed, cached or made discoverable. The 13 links with no recorded external access provide mitigating evidence, but Northwind must verify the completeness of access logs and investigate whether search engines retained copies. Disabling the feature limits further exposure but does not reverse information already accessed.
+The new sharing feature exposed patient reports through publicly accessible links without authentication, creating an impermissible disclosure risk. The four links accessed from unknown external IP addresses covered 412 patients across two clinics, and two were accessed by search engine crawlers, creating a possibility that patient information was indexed, cached or made discoverable. The 13 links with no recorded external access provide mitigating evidence, but Northwind must verify the completeness of access logs and investigate whether search engines retained copies. Disabling the feature limits further exposure but does not reverse information already accessed.
 
 My conclusion is to:
 
