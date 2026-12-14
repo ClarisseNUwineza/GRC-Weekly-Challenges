@@ -153,7 +153,7 @@ For questions or further coordination, please contact the Northwind Privacy Offi
 We will provide further updates as the investigation progresses.
 Regards,
 Northwind Health – Privacy & GRC Team
-Approximately 130 words. The clinic name and contact details should be completed before sending.
+
 
 # 5. Note to the CEO
 
